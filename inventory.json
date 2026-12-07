@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-18",
+  "updatedAt": "2026-12-07",
   "quantities": {
     "frango": null,
     "calabresa": null,
@@ -10,6 +10,8 @@
     "tradicional": null,
     "especial": null,
     "canela": null,
-    "paodequeijo": null
+    "paodequeijo": null,
+    "chocotone": null,
+    "panetone": null
   }
 }
